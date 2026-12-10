@@ -5,5 +5,5 @@
   "description": "Offline-first sync of small JSON documents through a private GitHub repo (contents API). No dependencies.",
   "type": "module",
   "scripts": { "test": "node --test" },
-  "license": "MIT"
+  "license": "UNLICENSED"
 }
