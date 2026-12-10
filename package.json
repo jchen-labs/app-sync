@@ -1,0 +1,9 @@
+{
+  "name": "app-sync",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline-first sync of small JSON documents through a private GitHub repo (contents API). No dependencies.",
+  "type": "module",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
